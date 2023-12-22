@@ -1,1 +1,1 @@
-Welcome to the NelmioCorsBundle wiki!
+Welcome to the NelmioCorsBundle wiki
